@@ -1,0 +1,446 @@
+{
+  "images": [
+    {
+      "image_ref": "071_png_jpg.rf.ad20f4a0ef50616c57e89d91c628fc7f.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three beverage bottles on the top shelf; lower shelf holds small dairy cups.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "green bottle",
+          "name": "",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "dark bottle",
+          "name": "",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "green bottle",
+          "name": "",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "yogurt cup",
+          "name": "",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "yogurt cup",
+          "name": "",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "packaged_food container",
+          "name": "",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 5,
+      "image_quality_description": "Dim lighting, slight blur, items faint but identifiable."
+    },
+    {
+      "image_ref": "1685517909441_jpg.rf.0a93cf5631749f995e5076b117296589.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Middle shelf shows a large green bottle; bottom shelf has leafy greens.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "green bottle",
+          "name": "",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "leafy greens",
+          "name": "",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 4,
+      "image_quality_description": "Low visibility due to noise and occlusion, some contents identifiable."
+    },
+    {
+      "image_ref": "20230531_200031_jpg.rf.453bf27920d7e63d3cbfcbb1aabbe4e8.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Top shelf contains containers; middle shelf has assorted items; bottom shelf includes greens and bread.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "yogurt cup",
+          "name": "",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "tomatoes",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "bread loaf",
+          "name": "",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 6,
+      "image_quality_description": "Bright interior, contents reasonably visible; several containers and produce on shelves."
+    },
+    {
+      "image_ref": "DSC_5758_JPG_jpg.rf.a3c5d21e3c24a587ebd7da5ca2652ec0.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Top shelf contains peppers; bottom shelf has lettuce and bananas.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "red bell pepper",
+          "name": "",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "banana",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "lettuce",
+          "name": "",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 5,
+      "image_quality_description": "Moderate lighting;produce clearly visible."
+    },
+    {
+      "image_ref": "DSC_5795_JPG_jpg.rf.cf4785eaeeda2b8abcdb4711277e00ed.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Top shelf with various items; middle shelf vegetables; bottom shelf with bread and dairy.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "tomatoes",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "milk carton",
+          "name": "",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "bread loaf",
+          "name": "",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "banana",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 4,
+      "image_quality_description": "Dim lighting, some blur; contents visible with moderate glare."
+    },
+    {
+      "image_ref": "DSC_5834_JPG_jpg.rf.c1560fa4b05ecf9b28d2209003d2e67b.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Top shelf left with a cucumber; middle shelf has peppers; bottom shelf contains bread and bananas.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "cucumber",
+          "name": "",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "red bell pepper",
+          "name": "",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "bread loaf",
+          "name": "",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "banana",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 4,
+      "image_quality_description": "Moderate light; contents visible with some glare."
+    },
+    {
+      "image_ref": "DSC_5939_JPG_jpg.rf.4015a3c9f43b2aeffd7c1e336ee9bd91.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Top shelf contains tomatoes; middle shelf has an egg carton; bottom shelf includes a banana.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "tomatoes",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "egg carton",
+          "name": "",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "banana",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 4,
+      "image_quality_description": "Bright enough; some speckling artefacts but items identifiable."
+    },
+    {
+      "image_ref": "DSC_6205_JPG_jpg.rf.26f2658371ebfc7693a8a32cbac0e276.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Bottom shelf shows a group of bananas and some greens; a dairy item on the bottom right.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "banana",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "green leafy vegetable",
+          "name": "",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "dairy product",
+          "name": "",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 4,
+      "image_quality_description": "Dim lighting with some glare; contents visible though not very sharp."
+    },
+    {
+      "image_ref": "WhatsApp-Image-2023-06-02-at-18-24-22_jpeg_jpg.rf.974fc39f4f0521ca2a6d8e00c0fc5d8b.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "A fridge interior with at least one shelf visible. A dark round object is on the left and a yellow/orange packaged item is on the right.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "dark round object",
+          "name": "",
+          "category": "unknown",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "yellow/orange packaged item",
+          "name": "",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 3,
+      "image_quality_description": "Dim lighting, high noise, partial blur; contents not clearly legible."
+    },
+    {
+      "image_ref": "istockphoto-612231600-612x612_jpg.rf.bc4247188c751fab4590b65469250b5d.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "A fridge interior or display with multiple colorful fruit cups in clear containers. The central container appears to hold orange slices.",
+      "objects": [
+        {
+          "object_id": 0,
+          "label": "orange fruit cup",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 0,
+          "label": "fruit cup assortment",
+          "name": "",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "unknown"
+          }
+        }
+      ],
+      "image_quality_score": 4,
+      "image_quality_description": "Bright colors, moderate blur and compression artifacts; contents are reasonably recognizable."
+    }
+  ]
+}
