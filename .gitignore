@@ -1,0 +1,28 @@
+# Exclude all folders/directories
+*/
+
+# But keep specific files in root
+!.gitignore
+!*.py
+!*.ipynb
+!*.json
+!*.yaml
+!*.yml
+!*.md
+!*.txt
+
+# Exclude specific large dataset folders
+Dataset_230925_Revised/
+Filtered/
+high_quality_images/
+labels/
+Sample_100/
+
+# Exclude system files
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+

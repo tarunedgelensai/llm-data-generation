@@ -1,0 +1,4184 @@
+{
+  "images": [
+    {
+      "image_ref": "14_jpg.rf.03eb009d074a897722fa05c518d3dcec.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Single surface close-up on a cutting board, no fridge interior visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "raw chicken legs",
+          "category": "meat",
+          "placement": {
+            "compartment": "unknown",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "unknown"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "tomatoes on vine",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "unknown",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "unknown"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "garlic cloves",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "unknown",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "unknown"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Sharp focus, balanced lighting, clear visibility of items."
+    },
+    {
+      "image_ref": "20230531_201419_jpg.rf.3d73642f097286173d276fc72485c1cc.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Two shelves visible with various containers and packages.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "cream cheese container",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "red plastic container",
+          "category": "unknown",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "blue-lid plastic container",
+          "category": "unknown",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "packaged sliced cheese",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 5,
+      "image_quality_description": "Blurred image, uneven lighting, some labels not clearly readable."
+    },
+    {
+      "image_ref": "20230912_201257_jpg.rf.e1f2d5d1c252d79a199cbb825ba0c2c1.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Single compartment with four shelves, no visible door racks or freezer section.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "onion",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "carrot",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "zucchini",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "garlic bulb",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, minimal noise, evenly framed."
+    },
+    {
+      "image_ref": "20230912_201621_jpg.rf.4197582b8e7dc44c80b2349ce2075c2f.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Single compartment with four shelves, no visible door racks or freezer section.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "onion",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "carrot",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "zucchini",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "garlic bulb",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Well-lit, sharp, minimal noise, well-centered contents."
+    },
+    {
+      "image_ref": "20230912_201707_jpg.rf.980d3e5d341d6086f3c4800a66adf2b9.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves, each storing different vegetables, with a closed crisper drawer at the bottom.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "root ginger",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "red onion",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "carrot",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "bottle gourd",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "garlic bulb",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "green chili",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "tomatoes",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, minimal noise, details well captured."
+    },
+    {
+      "image_ref": "20230925_090556_jpg.rf.10eae21c736d2009e341a80256d0eb88.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves displaying various vegetables and a package, with a crisper drawer at the bottom.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "eggplant",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cauliflower",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "ginger",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "figs",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "tomatoes",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "herbs on plate",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "bottle gourd",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "boxed packaged food",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Well-lit, sharp focus, minimal noise, contents clearly visible."
+    },
+    {
+      "image_ref": "20230929_225042_jpg.rf.3087bcf221725920446fa66bf45e6ec5.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three shelves visible with some vegetables and fruits spread across. No door racks or drawers visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "bitter melon",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "lemons",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "lettuce",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cucumber",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "carrots",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "unidentified vegetables",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Well-lit, clear visibility, minimal reflections, good focus across shelves."
+    },
+    {
+      "image_ref": "20230929_230950_jpg.rf.55fa9e02c8d745628f29e0535a6b6524.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Four shelves visible with various fruits, vegetables, and eggs. No door racks or clear layout of drawers.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "box of packaged food",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cucumber",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "apples",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "lettuce",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "bitter melon",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "middle",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 7,
+      "image_quality_description": "Adequate lighting, slightly less sharp focus, some areas clearer than others."
+    },
+    {
+      "image_ref": "20231001_202843_jpg.rf.bd2f2f44ff3e5c475869013fac6f6c85.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three main shelves, no visible freezer or door racks.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "pumpkin slice",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "lemons",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "ginger roots",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cucumber",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "tomato",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "orange",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, minimal noise, well-cropped image."
+    },
+    {
+      "image_ref": "20231001_203204_jpg.rf.b5fe92c7ebd09165ac163b5e58aea460.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three visible shelves, no freezer or door compartments visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "dark beverage carton",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "ginger roots",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cucumber",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "tomato",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "lemons",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "pumpkin slice",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "packaged dessert",
+          "category": "dessert",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 7,
+      "image_quality_description": "Moderate lighting with some shadows, mostly clear focus, slight reflection."
+    },
+    {
+      "image_ref": "21ee9047-7534-4d16-a8a1-b6add95412b0_JPG_jpg.rf.e2e172ccd4aca17025e90bb49b027d38.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves with one crisper drawer at the bottom, no door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "white mushroom",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "red tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "brinjal",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "bell peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "containers with items",
+          "category": "unknown",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "unknown"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Clear lighting, sharp focus, minimal noise, good visibility of contents."
+    },
+    {
+      "image_ref": "3f8b737c-6631-4839-8f96-e545abb9ee38_JPG_jpg.rf.e65af91b1151da6e6ebc23fb1e8ac8b9.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves with one crisper drawer at the bottom, no door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "red tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "brinjal",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "small potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "garlic bunches",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "containers with items",
+          "category": "unknown",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "unknown"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Bright lighting, clear focus, little noise, labels visible, good framing."
+    },
+    {
+      "image_ref": "5d0257d92100009518efd374_jpeg_jpg.rf.5491249e02335af18d3ff9fd152b1911.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three glass shelves, a crisper drawer at the bottom, and a door with multiple racks. Various items organized on shelves and door.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "gallon of water",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "jar of pickles",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "wrapped cheese",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cucumber",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "lettuce",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "yellow lemons",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "eggs in carton",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "apples",
+          "category": "fruit",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, well-defined contents, slight reflection."
+    },
+    {
+      "image_ref": "6c18efbb-0c8f-4038-bfb0-14a57269b0df_JPG_jpg.rf.3afa5b4112168edfd1e8fe0859edb61d.jpg",
+      "fridge_type": "side_by_side",
+      "fridge_description": "Three empty glass shelves and two clear crisper drawers. Limited items inside, mostly on upper shelves.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "coriander bunch",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "garlic bulbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Even lighting, sharp focus, minimal reflections, labels clearly visible."
+    },
+    {
+      "image_ref": "7df06d79-021c-47c8-9541-e16dc63f3622_JPG_jpg.rf.6a5633608134502704f599d47c6be9f9.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three shelves with glass, one visible crisper drawer at the bottom. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "red potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "herbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "bread in plastic",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Even lighting, clear focus, some reflections, contents easily visible."
+    },
+    {
+      "image_ref": "8_jpg.rf.1bc8804640c90ee79c13ed705fa48efb.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Close-up view on a single chicken piece, no fridge features visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "raw chicken piece",
+          "category": "meat",
+          "placement": {
+            "compartment": "unknown",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting and focus, single object well framed and clear."
+    },
+    {
+      "image_ref": "8cd353d6-795c-4b6a-833e-4fd023fb4988_JPG_jpg.rf.e3d3045aaa299658cf1c76c28f5fe185.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves visible with two crisper drawers at the bottom. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cilantro",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "zucchini",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "ginger",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "green peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "cauliflower",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Bright lighting with clear focus; minimal reflections."
+    },
+    {
+      "image_ref": "IMG_20231001_130603_jpg.rf.d95d2554254fee9623d852de4cefb499.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Two main shelves visible with one crisper drawer at the bottom. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "bread package",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "milk carton",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "ginger",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "garlic bulbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "clams",
+          "category": "seafood",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "carrots",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "eggplant",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Bright lighting, crisp focus, and clear contents visibility."
+    },
+    {
+      "image_ref": "IMG_20231001_131242_jpg.rf.f03cfcc177f4aa37b325a1b1b594de56.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three main shelves with an Easy Slide mechanism, bottom crisper drawer, top shelf.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "two tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "green peppers in a bowl",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "eggs in a bowl",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "loaf of bread",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Well-lit, clear image with good focus, minimal reflections."
+    },
+    {
+      "image_ref": "IMG_20231001_131743_jpg.rf.41fdf7c0aa4fe64bbeec0bb3162a5ed6.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three main shelves with an Easy Slide mechanism, bottom crisper drawer, top shelf.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "eggplant",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "cauliflower",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "green peppers in a bowl",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "carrot",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Bright lighting, sharp focus, labels readable, minimal glare."
+    },
+    {
+      "image_ref": "IMG_20231001_132757_jpg.rf.6523a74f6a153b66edf7697082646f74.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three glass shelves, one with cover, and a crisper drawer. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "loaf of bread in bag",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "bunch of tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "pack of cookies",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "tray of eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "pack of dairy product",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Well-lit, clear focus, minimal noise, labels and items visible."
+    },
+    {
+      "image_ref": "IMG_20231001_133228_jpg.rf.a770f5a817216fad730c5f62dec05590.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three glass shelves, one with cover, and a crisper drawer. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "tray of eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "loaf of bread in bag",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "green peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Even lighting, sharp focus, minimal noise, clearly visible contents."
+    },
+    {
+      "image_ref": "IMG_20231029_125602_jpg.rf.00a01a62106b52e61bdbc5ff624c0fe9.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves with no visible door racks, no apparent drawers or freezer.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cauliflower",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "purple eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "brown pear",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "red onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "garlic cloves",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "eggs on a plate",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, sharp focus, minimal noise, well-framed and clear items."
+    },
+    {
+      "image_ref": "IMG_3335_jpg.rf.ab4b049eb2d017643fd8ba379e037716.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves without door racks or visible drawers, standard interior setup.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "red onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "garlic cloves",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "cauliflower",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 7,
+      "image_quality_description": "Even lighting, moderate focus, slight noise, clear view of contents."
+    },
+    {
+      "image_ref": "IMG_3354_jpg.rf.0d7b6746106e6899b8e6301e30ccf066.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Fridge with three glass shelves, no visible drawers or door racks.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "pack of ready-to-eat noodles",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "green cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, minimal reflections, well-framed image."
+    },
+    {
+      "image_ref": "IMG_3372_jpg.rf.c1c40c21658b4e10d982c8be6c49b8cf.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Fridge with three glass shelves, no visible drawers or door racks.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "pack of ready-to-eat noodles",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "garlic bulbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "potato",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 7,
+      "image_quality_description": "Dim lighting, sharp focus, some reflections, contents visible."
+    },
+    {
+      "image_ref": "IMG_4117_jpg.rf.5bd9a384f2f5ea638c5c142d84181381.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves visible with clear glass; no door racks or drawers visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "green bell peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "figs on plate",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "tomatoes",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Bright lighting, sharp focus, minimal noise, clear image."
+    },
+    {
+      "image_ref": "IMG_4120_jpg.rf.bc633eec8dcf690b1853dac6e84688a7.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves visible with clear glass; no door racks or drawers visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "green bell peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "figs on plate",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "tomatoes",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Bright lighting, clear focus, minor reflections."
+    },
+    {
+      "image_ref": "IMG_4261_jpg.rf.e8788cd21ffc3149bef02ea6fedef51f.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Fridge with three main shelves and a bottom crisper drawer. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "garlic bulbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "red tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "green peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Bright, clear image with even lighting and sharp focus."
+    },
+    {
+      "image_ref": "IMG_4274_jpg.rf.7bfd85801d8a001c5f7744aa28f2cef5.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Fridge with three main shelves and a bottom crisper drawer. No door racks visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "red tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cabbage",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "garlic bulbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Well-lit, sharp image with clear visibility of items."
+    },
+    {
+      "image_ref": "IMG_4311_jpg.rf.fe44f722a0bc7186cde2f8805d601d0e.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves with a variety of vegetables, no visible door racks or freezer compartment.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "three tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "four onions",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "cauliflower head",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "lettuce bunch",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "three round eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "two cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "cabbage head",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "three potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, sharp focus, slight reflections, well-organized layout."
+    },
+    {
+      "image_ref": "IMG_4713_jpg.rf.9e406a1f8b1125f1b4e5a0fcefd399ae.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves with assorted vegetables, no apparent freezer or door racks.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cabbage head",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "cauliflower head",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "two round eggplants",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "long eggplant",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "four carrots",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Even lighting, sharp focus, colors natural, contents easily visible."
+    },
+    {
+      "image_ref": "IMG_4720_jpg.rf.52ad8c1c7d2dbca811e9e410a9c88b86.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves, no door racks visible, clear glass shelves, no drawers.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green bell peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cauliflower",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "ginger root",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "eggplant bunch",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "carrots",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Bright lighting, clear focus, minimal noise, good visibility."
+    },
+    {
+      "image_ref": "IMG_4745_jpg.rf.d46842edf715f670b3daf9cf0cc4cdbb.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three shelves, no door racks visible, clear glass shelves, no drawers.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green bell peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "potatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "eggs",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "parsley",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "mushrooms",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Consistent lighting, clear details, labels readable, minimal reflections."
+    },
+    {
+      "image_ref": "IMG_6367_JPG_jpg.rf.4981c38bc13fc500d5f7c0e5b439ba5a.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Two shelves are visible with a top shelf partially obstructed by items. No drawers visible.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "plastic container with leftovers",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "ceramic mug",
+          "category": "other",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "unknown",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "unidentified can",
+          "category": "unknown",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 3,
+      "image_quality_description": "Blurred image with noise and strong reflections, hindering visibility."
+    },
+    {
+      "image_ref": "IMG_6368_JPG_jpg.rf.df64fd3ebc08d31a87185c05ca4a9e10.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Two main shelves with jars and bottles on both. Items distributed throughout.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "mango",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "red apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "jar of mustard",
+          "category": "condiment",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "bottle of dark beverage",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "red bell pepper",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "plastic container with vegetables",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 6,
+      "image_quality_description": "Moderate lighting, slight blur, some areas not well-defined."
+    },
+    {
+      "image_ref": "IMG_6371_JPG_jpg.rf.6c5cd37cfd1f65c4d99c4977bf552b6b.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three door racks with mixed items, including bottles and jars. Top shelf with eggs and packaged food.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "egg tray",
+          "category": "egg",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "packaged yogurt",
+          "category": "dairy",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "large beverage bottle",
+          "category": "bottle",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "dark glass bottle",
+          "category": "bottle",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "center",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "plastic container",
+          "category": "unknown",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "center",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "jar with pickles",
+          "category": "jar",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "center",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 5,
+      "image_quality_description": "Blurry, spots throughout image, lighting adequate, some contents obscured."
+    },
+    {
+      "image_ref": "fridge16_jpg.rf.9c2c77a87ac44c2c7792fbe4f74f4c61.jpg",
+      "fridge_type": "french_door",
+      "fridge_description": "Four main shelves with organized containers and bottles. Visible crisper drawers and door shelves.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "egg tray",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "soda cans",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "carrot sticks in container",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "green leafy vegetable in container",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "red bell peppers in container",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "sliced cucumbers in container",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "bottled beverages",
+          "category": "bottle",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "fresh herbs",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "asparagus bundle",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "milk carton",
+          "category": "dairy",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Even lighting, clear focus, slightly rotated angle, contents visible."
+    },
+    {
+      "image_ref": "fridge16_jpg.rf.9c4b4b048649d5d269037607d1337ee2.jpg",
+      "fridge_type": "top_freezer",
+      "fridge_description": "Three main shelves, two crisper drawers, door has multiple racks with bottles and cans.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green beverage bottles",
+          "category": "beverage",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "milk cartons",
+          "category": "dairy",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "dark condiment bottle",
+          "category": "condiment",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cheese",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "jars",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, minimal noise, contents visible."
+    },
+    {
+      "image_ref": "fridge20_jpg.rf.37205a06361ed5f6fe3545e98184a5d3.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Five shelves without door racks, with a visible crisper drawer at the bottom.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "can of beverage",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "sliced meat",
+          "category": "meat",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "green leafy vegetable",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "bottle of milk",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "butter",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "yogurt container",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "steak",
+          "category": "meat",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "salmon fillet",
+          "category": "fish",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "lettuce",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 11,
+          "label": "broccoli",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 7,
+      "image_quality_description": "Even lighting but some blur, contents distinguishable."
+    },
+    {
+      "image_ref": "inside-fridge_42_jpg.rf.a6ad798d729cb70988813dca6e08a569.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Fridge with three main shelves and a top freezer section. Items are organized across the shelves and base.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "pack of yogurt drinks",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "packaged meat",
+          "category": "meat",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "packaged cheese",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "orange juice carton",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "white cheese container",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "bell peppers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "dark beverage bottle",
+          "category": "beverage",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Bright lighting, clear visibility, minimal reflections, well-organized."
+    },
+    {
+      "image_ref": "photo_10_2023-03-11_21-51-48_jpg.rf.d86381849b1b7691dbbdcc41d154b424.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Fridge with three main shelves and door storage. Items are spread across shelves.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "bowl with fruit pieces",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "yogurt container",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "red apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "jar with pickles",
+          "category": "condiment",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "dark bottle",
+          "category": "bottle",
+          "placement": {
+            "compartment": "door",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "unknown"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Clear focus, well-lit, slight reflection on jars, contents visible."
+    },
+    {
+      "image_ref": "photo_10_2023-03-18_23-58-14_jpg.rf.4b4cac9c009e309d9c53b2b6f1654d6a.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three main shelves, one drawer shelf, and a bottom section. Various bottles and containers.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "bananas",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "butter pack",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "packaged meat",
+          "category": "packaged_food",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "boiled eggs in container",
+          "category": "egg",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "jar of pickles",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "green apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "jar of sauce",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 11,
+          "label": "banana",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Well-lit, sharp focus, minimal occlusion, good visibility of items."
+    },
+    {
+      "image_ref": "photo_13_2023-03-11_21-51-48_jpg.rf.b4df66821fa6a51dcf2cd4cdec377648.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three main shelves, corner drawer, and a bottom section. Mixture of produce and containers.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "container of fruit",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "apples",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "yogurt container",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "various jars",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "plastic container with leftovers",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Even lighting, sharp focus, clearly defined containers and produce."
+    },
+    {
+      "image_ref": "photo_17_2023-03-18_23-58-35_jpg.rf.d76a361015069be024727077628b91a5.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three main shelves with visible door racks on the left. Contains a small drawer below top shelf.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "tomato",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "pack of butter",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "wrapped cheese",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cauliflower in glass container",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "leftover dish with foil",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "jar of preserves",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "jars of pickles",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "orange",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "green apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "banana cluster",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 11,
+          "label": "bananas",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 12,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Good lighting, sharp image, contents clearly visible, minimal reflections."
+    },
+    {
+      "image_ref": "photo_17_2023-03-18_23-58-41_jpg.rf.a9cc63e878a840a1079e873db94f6e41.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three main shelves with visible door racks on the right. Contains a small drawer below top shelf.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "pack of butter",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "wrapped cheese",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "leftover dish with foil",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "cauliflower in glass container",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "jar of preserves",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "pickles",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "green apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 9,
+          "label": "bananas cluster",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 10,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 11,
+          "label": "bananas",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 12,
+          "label": "jar of preserves",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 9,
+      "image_quality_description": "Bright lighting, clear focus, contents easily discernible, minimal reflections."
+    },
+    {
+      "image_ref": "photo_18_2023-03-18_23-58-14_jpg.rf.e40ca3b7e6c2df2f9db0c00beca6f135.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three main shelves with one suspended basket, door not visible, no freezer compartment shown.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green apples",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "bunch of bananas",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cucumber",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "plastic container with cake",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "glass dish with food",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "eggs in pack",
+          "category": "dairy",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 8,
+          "label": "yellow melon",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, low noise, well-framed image."
+    },
+    {
+      "image_ref": "photo_2_2023-03-18_23-58-35_jpg.rf.b4b8dbe61156ed7a9e764c3c4c0fbcbf.jpg",
+      "fridge_type": "single_compartment",
+      "fridge_description": "Three main shelves with one suspended basket, door not visible, no freezer compartment shown.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "green apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "bunch of bananas",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "cucumbers",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "plastic container with cake",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "glass dish with food",
+          "category": "leftover",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "tomatoes",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "left"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Good lighting, clear focus, labels readable, well-compartmentalized."
+    },
+    {
+      "image_ref": "photo_6_2023-03-11_21-51-48_jpg.rf.1578b8e14d1cf041788a96eaf563e07c.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Three shelves with various items, no visible door racks. Contains some plastic containers and bags.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "bowl of mixed fruit",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "covered melon half",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "bagged apple",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "bagged oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "upper_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "jar of pickles",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "bagged vegetables",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "lower_middle",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 7,
+          "label": "plastic containers",
+          "category": "unknown",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "center"
+          }
+        }
+      ],
+      "image_quality_score": 7,
+      "image_quality_description": "Good lighting, clear focus, minimal reflections, contents mostly visible."
+    },
+    {
+      "image_ref": "photo_8_2023-03-18_23-58-35_jpg.rf.5752dab2286e8b758409940cb454b11e.jpg",
+      "fridge_type": "unknown",
+      "fridge_description": "Two shelves with crisper drawers, variety of fruits, jars, and vegetables organized neatly.",
+      "objects": [
+        {
+          "object_id": 1,
+          "label": "oranges",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "left"
+          }
+        },
+        {
+          "object_id": 2,
+          "label": "bananas",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 3,
+          "label": "green apples",
+          "category": "fruit",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 4,
+          "label": "mixed jam jars",
+          "category": "jar",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "top",
+            "horizontal_position": "right"
+          }
+        },
+        {
+          "object_id": 5,
+          "label": "crisper drawer with assorted vegetables",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "crisper_drawer",
+            "shelf_level": "not_applicable",
+            "horizontal_position": "center"
+          }
+        },
+        {
+          "object_id": 6,
+          "label": "vegetable pack",
+          "category": "vegetable",
+          "placement": {
+            "compartment": "main",
+            "shelf_level": "bottom",
+            "horizontal_position": "right"
+          }
+        }
+      ],
+      "image_quality_score": 8,
+      "image_quality_description": "Clear image with even lighting; minimal reflections, focus sharp."
+    }
+  ]
+}
